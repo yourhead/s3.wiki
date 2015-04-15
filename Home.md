@@ -15,10 +15,10 @@ To reduce plist clutter your icon should have a base name which all the icon siz
 `<filename>_large.png` and `<filename>_large@2x.png`
 
 #### Medium:32px (@2x 64px)
-`<filename>_large.png` and `<filename>_large@2x.png`
+`<filename>_medium.png` and `<filename>_medium@2x.png`
 
 #### Small:16px (@2x 32px)
-`<filename>_large.png` and `<filename>_large@2x.png`
+`<filename>_small.png` and `<filename>_small@2x.png`
 
 ### Overlap
 There is some purposeful overlap in the sizes. (e.g. The small @2x image -- 32px, is the same size as the Medium standard image -- 32px). For most stacks this means there are a couple less icon sizes to create. However, since these **must** be stored in separate files these two files do not have to be the same.
