@@ -6,7 +6,7 @@ S3 will be backwards compatible to S2 icon sizes. You can continue to use S2 ico
 
 ### Retina
 All image resources in S3 should be in both standard and HiDPI.  Following Apple convention, retina images should be named the same as their standard counterpart with "@2x" at the end of the name before the extension.
-Example: icon_large.png and icon_large@2x.png
+> Example: icon_large.png and icon_large@2x.png
 
 ### Naming convention
 To reduce plist clutter your icon should have a base name which all the icon sizes are based on.
