@@ -23,7 +23,7 @@ To reduce plist clutter your icon should have a base name which all the icon siz
 ### Overlap
 There is some purposeful overlap in the sizes. e.g. The small @2x image (32px) is the same size as the Medium standard image (32px). For most stacks this means there are a couple less icon sizes to create. However, since these **must** be stored in separate files these two files do not have to be the same.
 
-Photoshop Template:
+### Photoshop Template:
 This is a template that I've used to create some of the new icons for S3. You are free to use it as a starting point if you like. Although I would encourage you to make your icons unique.
 
-https://github.com/yourhead/s3/raw/master/stack_icon_template.psd
+Download: [Stack Icon Template (psd)](https://github.com/yourhead/s3/raw/master/stack_icon_template.psd)
