@@ -27,3 +27,7 @@ There is some purposeful overlap in the sizes. (e.g. The small @2x image -- 32px
 This is a template that I've used to create some of the new icons for S3. You are free to use it as a starting point if you like. Although I would encourage you to make your icons unique.
 
 Download: [Stack Icon Template (psd)](https://github.com/yourhead/s3/raw/master/stack_icon_template.psd)
+
+### Doobox
+Gary from Doobox has created a utility to export icons from a single 512px master.
+Download: [Stack Icon Utility]: https://www.dropbox.com/s/sv5puee0q7waock/Stack%20Icon.app.zip?dl=0)
