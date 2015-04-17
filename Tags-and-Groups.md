@@ -14,5 +14,8 @@ Do not include the developer name, copyright, or special characters.
 ### Developer name & Company name
 There will be a separate entry for developer name and users will be able to sort based on that if they choose -- so there is no reason to include the developer name in the tags.
 
+### Sorting
+Users will be able to sort and search by tag. When sorting by tag, the first tag will be used to create a Group of library icons.
+
 ### Gaming the sort order
 Those caught gaming the sort order in order to make their stacks appear first or more prominently will be made an example of. Don't be that guy.
