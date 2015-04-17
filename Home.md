@@ -1,4 +1,6 @@
 
 ### Changes that your stack can make today to get ready for S3
 
-- [New Icon Sizes](https://github.com/yourhead/s3/wiki/Icons)
+- [Icons](https://github.com/yourhead/s3/wiki/Icons)
+- [Author](https://github.com/yourhead/s3/wiki/Author)
+- [Tags](https://github.com/yourhead/s3/wiki/Tags-and-Groups)
