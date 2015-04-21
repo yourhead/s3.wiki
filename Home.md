@@ -4,3 +4,4 @@
 - [Icons](https://github.com/yourhead/s3/wiki/Icons)
 - [Author](https://github.com/yourhead/s3/wiki/Author)
 - [Tags](https://github.com/yourhead/s3/wiki/Tags-and-Groups)
+- [View Mode](https://github.com/yourhead/s3/wiki/View-Mode)
