@@ -6,9 +6,10 @@ In the past these classes would appear on one of the wrapper divs (the "mez" div
 ### Practical implications
 More than likely this will have little effect on your CSS styles. If you were styling with something like this:
 
-`.venti #%id% {`
-`margin: 10px;`
-`}`
-
+```
+.venti #%id% {
+margin: 10px;
+}
+```
 
 It will simply continue to work.  If, however, you styled the "mez" div directly (in order to change the selection) then you may need test you stack and update the css.
