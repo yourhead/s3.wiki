@@ -8,7 +8,7 @@ More than likely this will have little effect on your CSS styles. If you were st
 
 ```
 .venti #%id% {
-margin: 10px;
+   margin: 10px;
 }
 ```
 
