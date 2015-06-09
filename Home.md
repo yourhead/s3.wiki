@@ -3,6 +3,7 @@
 
 - [Icons](https://github.com/yourhead/s3/wiki/Icons)
 - [jQuery](https://github.com/yourhead/s3/wiki/jQuery)
+- [Page Scoped HTML](https://github.com/yourhead/s3/wiki/pageScopedHTML)
 - [Author](https://github.com/yourhead/s3/wiki/Author)
 - [Tags](https://github.com/yourhead/s3/wiki/Tags-and-Groups)
 - [View Mode](https://github.com/yourhead/s3/wiki/View-Mode)
