@@ -4,15 +4,14 @@
 #### API changes that break current stacks
 
 - *there are no known breaking changes at this time*
-All stacks that have adhered to the API and follow best practices in web design should work in Stacks 3 without modification.
+All stacks that follow best practices in web design and use the API responsibly should work in Stacks 3 without modification.
 
-#### API changes that may cause issues with some stacks
-The default version of jQuery is now v2. It came out a very long time ago. Any stack following best practices should have updated well over a year ago. Stacks that still need more time (OMG, 2yrs wasn't enough?!? LOL) can request v1 from the API. See the link below for more info.
-
+#### API changes that may cause issues
+The default version of jQuery is now v2. Any stack following best practices should already be compatible. But for those few stranglers, we've got you covered, check out the compatibility versions.
 - [jQuery](https://github.com/yourhead/s3/wiki/jQuery)
 
-#### API that changes that you should implement to have a nice looking Stacks 3 experience
-The library now has retina icons and supports more icon sizes.  Stacks will scale icons (even Stacks 1 -- sized icons) but your users will have a nicer experience if you provide the new sizes as well. There is also author info and tags. These are both compatible with the existing RapidWeaver author info and the current group tag.
+#### UI updates
+Retina icon sizes, author info, and tags. Stacks will pull this info from Stacks 2 formats for compatibility. But adding new icons sizes and tags will improve your customer's experience
 
 - [Icons](https://github.com/yourhead/s3/wiki/Icons)
 - [Author](https://github.com/yourhead/s3/wiki/Author)
@@ -26,7 +25,9 @@ These are a few of the many API improvements that have been added to stacks.  Fo
 - [View Mode](https://github.com/yourhead/s3/wiki/View-Mode)
 - [Library Search](https://github.com/yourhead/s3/wiki/Library-Search)
 
-#### API that has been marked for removal and will be removed after a 12-month transition period
-Repeat will be going away, but you have at least a whole year to think about how to migrate to the new API -- which is a lot faster and more feature rich.
+
+
+#### API that has been marked for removal
+Repeat will be going away next year. There's no rush, but it's time to start thinking about updating to the new API.
 
 - [Repeat](https://github.com/yourhead/s3/wiki/Repeat)
