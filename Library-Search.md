@@ -14,4 +14,4 @@ In S3 we search the title, the subtitle, the author, and the tags.  All searchin
 S2 searched only title and group. There was no author, tag, or subtitle information present. S2 ignored capitalization, but did not ignore diacritical characters. And it was hella slow.
 
 ### What about the S2 "group"?
-The group tag is deprecated, but will be as a tag if no other tags are present.  If it is used as a tag it is searched.  If there are tags present the group field will be ignored and will not be searched.  You can see [this page](https://github.com/yourhead/s3/wiki/Tags-and-Groups) for more detail on tags and groups.
+Stacks 3 will fall back to the "group" plist entry if no tag info is found.  If it is used as a tag it is searched.  If there are tags present the group field will be ignored and will not be searched.  You can see [this page](https://github.com/yourhead/s3/wiki/Tags-and-Groups) for more detail on tags and groups.
