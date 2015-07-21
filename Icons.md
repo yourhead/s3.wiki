@@ -29,6 +29,8 @@ Download: [Stack Icon Template (psd)](https://github.com/yourhead/s3/raw/master/
 ### Doobox
 Gary from Doobox has created a utility to export icons from a single 512px master.
 Download: [Stack Icon Utility](https://www.dropbox.com/s/sv5puee0q7waock/Stack%20Icon.app.zip?dl=0)
+Doobox also created a template for Affinity Designer app.
+Download : [Affinity Designer Template](http://www.doobox.co.uk/sharing/Affinity-DesignerStackIconTemplate.zip)
 
 ### Stack Icons Automator
 https://github.com/jrondorf/stack-icons-automator
