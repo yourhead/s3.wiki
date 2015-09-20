@@ -1,6 +1,6 @@
 S3 is able to perform Image Transformation, API Description: <http://yourhead.github.io/StacksAPI/controls/imageTransform/index.html>
 
-Here are some plist examples:
+Here are some plist examples. If you have more than one image transformation, make sure to add all image IDs, which you want to export (I guess all) to one of the file templates (e.g. HTML). If the image ID is nowhere referenced, the picture will not be exported.
 
 Square image with max height and max width. The content will be cropped. Good for small square thumbnails:
 ```
