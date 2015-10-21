@@ -1,7 +1,7 @@
 ## String Escaping
 Stacks provides access to the RapidWeaver string escaping API. You can specify a specific string escaping format whenever you template replace a string from an "input" control (a text box).
 
-*NB: The specific behavior of these encodings is controlled by Rapidweaver, not Stacks.*
+*NB: The specific behavior of these encodings is controlled by Rapidweaver, not Stacks. For more info see the [NSString+RMKit.h header file in the RMKit framework](https://github.com/realmacsoftware/RWPluginKit/blob/master/Frameworks/RMKit.framework/Versions/A/Headers/NSString%2BRMKit.h)*
 
 ### String Escape Types
 
