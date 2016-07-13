@@ -1,1 +1,4 @@
-* Stacks 3.1: API Version 8
+| Stacks Plugin Version  | API Version |
+| ------------- | ------------- |
+| 3.0  | 7  |
+| 3.1  | 8  |
