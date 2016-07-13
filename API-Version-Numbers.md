@@ -1,2 +1,1 @@
-|Stacks Plugin Version|API Version|
-|3.1|8|
+* Stacks 3.1: API Version 8
