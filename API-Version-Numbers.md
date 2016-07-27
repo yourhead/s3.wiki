@@ -1,5 +1,5 @@
-| Stacks Plugin Version  | API Version | Sparkle Updater |
-| ------------- | ------------- | ------------- |
+| Stacks Plugin Version  | API Version | Sparkle Updater | RW | macOS |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1.0 | 1 | |
 | 1.4 | 2 | |
 | 2.1.8 | 3 | |
@@ -8,4 +8,4 @@
 | 2.6.3 | 6 | 6 |
 | 3.0 | 7 | 7 |
 | 3.1 | 8 | 7 (Bug) |
-| 3.1.1 | 9 | Hopefully 9 |
+| 3.2 | 9 | 9 (not tested) |
