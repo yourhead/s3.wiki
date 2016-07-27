@@ -9,3 +9,5 @@
 | 3.0 | 7 | 7 | 6+ | 10.9 - 10.11 |
 | 3.1 | 8 | 7 | 7.0+  | 10.9 - 10.11 |
 | 3.2 | 9 | 9 (?) | 7.1+  | 10.9 - 10.12 |
+
+For RW and macOS figures, have a look at http://info.yourhead.com/stacks/
