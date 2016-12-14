@@ -1,5 +1,18 @@
 ### jQuery default version
-The new default jQuery version 2.x.x (currently 2.1.4 at the time of this writing). You should test your stacks with Stacks 3 and jQuery 2 as soon as possible and resolve any conflicts.  Going forward you should ensure that your stack is tested with the latest version of jQuery.
+The new default jQuery version 2.x.x (currently 2.2.4 at the time of this writing). You should test your stacks with Stacks 3 and jQuery 2 as soon as possible and resolve any conflicts.  Going forward you should ensure that your stack is tested with the latest version of jQuery.
+
+### Complete list of available versions
+
+In Stacks v3.2.7: default jQuery is v2.2.4
+
+- jQuery 3
+3.1.1, 3.0.0
+
+- jQuery 2
+2.2.4, 2.1.4, 2.0.3
+
+- jQuery 1
+1.12.4, 1.11.3, 1.10.2, 1.9.1, 1.8.3
 
 ### Temporary compatibility versions
 In your stack's plist you can provide limits to the minimum or maximum version of jQuery that your stack is capable of using.  Stacks will choose the maximum version of jQuery that it can for all the stacks on the page.  If there is no version that satisfies all the requirements stacks will warn the user.
