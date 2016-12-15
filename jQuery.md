@@ -3,7 +3,10 @@ The new default jQuery version 2.x.x (currently 2.2.4 at the time of this writin
 
 ### Complete list of available versions
 
-In Stacks v3.2.7: default jQuery is v2.2.4
+##### default
+default jQuery is v2.2.4. if you specify no maximum, or use the old style plist keys to include jQuery, the page will deliver v2.2.4.
+
+to get jQuery 3, you must specify a minimum version of jQuery of v3.1.1
 
 ##### jQuery 3
 3.1.1
