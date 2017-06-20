@@ -13,12 +13,10 @@ Following Standard Libraries can be used and references inside the Info.plist in
 ```
 
 * jQuery
-* vue / vuejs
+* jQuery UI
 * FontAwesome
-
-
-
-
+* MooTools
+* vue / vuejs
 
 ## Custom Libraries
 
