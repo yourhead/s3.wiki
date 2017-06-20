@@ -1,15 +1,15 @@
 ## Standard Libraries
 
-Following Standard Libraries can be used and references inside the Info.plist:
+Following Standard Libraries can be used and references inside the Info.plist in the following way:
 
 ```	
 <key>libraries</key>
-	<array>
-		<dict>
-			<key>name</key>
-			<string>vue</string>
-		</dict>
-	</array>
+<array>
+	<dict>
+		<key>name</key>
+		<string>query</string>
+	</dict>
+</array>
 ```
 
 
