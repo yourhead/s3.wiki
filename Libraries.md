@@ -1,3 +1,10 @@
+## Standard Libraries
+
+
+
+
+## Custom Libraries
+
 S3 supports usage of custom libraries. This page should act as reference for library definitions shared among different developers. See also [https://github.com/yourhead/VelocityDemo](https://github.com/yourhead/VelocityDemo).
 
 Use [https://github.com/google/closure-compiler](https://github.com/google/closure-compiler) for minimizing js files if not available at source. Online service: **[http://closure-compiler.appspot.com/home](http://closure-compiler.appspot.com/home)**
