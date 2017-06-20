@@ -9,5 +9,6 @@
 | 3.0 | 7 |
 | 3.1 | 8 |
 | 3.2 | 9 |
+| 3.5 | 10 |
 
 For RW and macOS figures, have a look at http://info.yourhead.com/stacks/
