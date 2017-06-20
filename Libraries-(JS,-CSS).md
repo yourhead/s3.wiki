@@ -1,6 +1,16 @@
 ## Standard Libraries
 
+Following Standard Libraries can be used and references inside the Info.plist:
 
+```	
+<key>libraries</key>
+	<array>
+		<dict>
+			<key>name</key>
+			<string>vue</string>
+		</dict>
+	</array>
+```
 
 
 ## Custom Libraries
