@@ -1,1 +1,0 @@
-Following new features have been introduced in Stacks 3.5
