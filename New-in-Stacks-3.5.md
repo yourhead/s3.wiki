@@ -8,9 +8,11 @@ http://api.yourhead.com/keys/updateInfoSignature/
 
 ## Page scoped properties
 http://yourhead.com/appcast/RW6/beta/Stacks3/pagescope.mp4
+http://api.yourhead.com/controls/button/index/#scope
 
 ## Properties inheritance
 http://yourhead.com/appcast/RW6/beta/Stacks3/inheritance.mp4
+http://api.yourhead.com/controls/button/index/#inheritsFrom
 
 ## Preprocessor (new if edit macros)
 http://api.yourhead.com/keys/preprocessor/
@@ -20,15 +22,28 @@ http://api.yourhead.com/templates/display/
 https://github.com/yourhead/s3/wiki/Libraries-References-(JS-CSS)
 
 ## Date Formating
+http://api.yourhead.com/templates/date/
 
 ## MIA information
 http://api.yourhead.com/keys/missingURL/
 http://api.yourhead.com/keys/missingHtml/
 
-## CSS class
-
 ## Link attributes
 http://api.yourhead.com/templates/link/
 
-## Enable
+## Enable operations
 http://api.yourhead.com/controls/button/index/#enable
+
+## New or formerly undocumented templates
+http://api.yourhead.com/templates/pageFilename/
+http://api.yourhead.com/templates/pageTitle/
+http://api.yourhead.com/templates/pageNavigationTitle/
+http://api.yourhead.com/templates/pageUniqueID/
+Stack Version: http://api.yourhead.com/templates/stackVersion/
+Stack Build: http://api.yourhead.com/templates/stackBuild/
+Stack Group: http://api.yourhead.com/templates/stackGroup/
+Stack Class (in beta 9): http://api.yourhead.com/templates/stackClass/
+Stacks Version: http://api.yourhead.com/templates/stacksVersion/
+Stacks Build: http://api.yourhead.com/templates/stacksBuild/
+RapidWeaver Version: http://api.yourhead.com/templates/rapidweaverVersion/
+RapidWeaver Build: http://api.yourhead.com/templates/rapidweaverBuild/
