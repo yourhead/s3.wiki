@@ -10,6 +10,7 @@ http://api.yourhead.com/keys/updateInfoSignature/
 http://yourhead.com/appcast/RW6/beta/Stacks3/pagescope.mp4
 
 ## Properties inheritance
+http://yourhead.com/appcast/RW6/beta/Stacks3/inheritance.mp4
 
 ## Preprocessor (new if edit macros)
 http://api.yourhead.com/keys/preprocessor/
