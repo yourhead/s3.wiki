@@ -7,6 +7,7 @@ http://api.yourhead.com/keys/updateInfoPublicKey/
 http://api.yourhead.com/keys/updateInfoSignature/
 
 ## Page scoped properties
+http://yourhead.com/appcast/RW6/beta/Stacks3/pagescope.mp4
 
 ## Properties inheritance
 
