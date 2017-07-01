@@ -1,6 +1,4 @@
-- work in progress - 
-
-**A one page info what's new in Stacks 3.5**
+**A one page info what's new in Stacks 3.5 - work in progress**
 
 ## Securing updates
 https://github.com/yourhead/s3/tree/master/secure_stack_API
