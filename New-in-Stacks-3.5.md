@@ -22,7 +22,7 @@
 * http://api.yourhead.com/templates/display/
 
 ## Vue.js support
-* https://github.com/yourhead/s3/wiki/Libraries-References-(JS-CSS)
+* https://github.com/yourhead/s3/wiki/JS-and-CSS-Library-References
 
 ## Date Formating
 * http://api.yourhead.com/templates/date/
