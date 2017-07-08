@@ -37,7 +37,7 @@
 ## Enable operations
 * http://api.yourhead.com/controls/button/index/#enable
 
-## New or formerly undocumented templates
+## Further new, formerly undocumented, or updated templates
 * http://api.yourhead.com/templates/pageFilename/
 * http://api.yourhead.com/templates/pageTitle/
 * http://api.yourhead.com/templates/pageNavigationTitle/
@@ -50,3 +50,4 @@
 * Stacks Build: http://api.yourhead.com/templates/stacksBuild/
 * RapidWeaver Version: http://api.yourhead.com/templates/rapidweaverVersion/
 * RapidWeaver Build: http://api.yourhead.com/templates/rapidweaverBuild/
+* Container: http://api.yourhead.com/templates/slice/
