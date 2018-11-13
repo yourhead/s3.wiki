@@ -40,3 +40,11 @@ The content of this template will be placed immediately BEFORE all other stack c
 The content of this template will be placed immediately AFTER all other stack content. This is a place to add content that may need to be added only once to the body tag. Some Javascript works best that way.
 
 *Note:  It would be preferred to place this content just before the </body> tag. This is a known limitation that is currently unsolvable due to RW API limitations. If those limits are lifted this behavior will be improved.*
+
+
+
+### Page Scoped HTML, before HTML starting tag
+
+**Plist template dict scope:** ```pagePrefix```
+
+The content of this template will be placed immediately BEFORE all other HTML content.
